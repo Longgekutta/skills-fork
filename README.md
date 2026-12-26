@@ -264,3 +264,10 @@ General workflow tools, not code-specific.
 
 - **[grilling](./skills/productivity/grilling/SKILL.md)**: Interview the user relentlessly about a plan, decision, or idea until every branch of the design tree is resolved. The reusable interview primitive behind `grill-me`, `grill-with-docs`, `triage`, `wayfinder` and `improve-codebase-architecture`.
 - **[writing-for-agents](./skills/productivity/writing-for-agents/SKILL.md)**: Writing documents for agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.
+
+---
+
+> **FORK NOTICE（这不是我们的原创仓库）**
+> 本仓库是 `mattpocock/skills` 的只读镜像 fork，仅用于学习与追踪上游。
+> 上游作者与 License 以原仓库为准：<https://github.com/mattpocock/skills>
+> 仓库名末尾的 `-fork` 标记即为来源提示；如需采用请以原仓库为准。
